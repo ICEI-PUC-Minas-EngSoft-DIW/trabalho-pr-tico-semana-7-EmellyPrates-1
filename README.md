@@ -4,12 +4,12 @@ Nessa atividade, vamos dar os primeiros passos com JavaScript, praticando com a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome: Emelly Vitória Prates Maciel 
+- Matricula: 1563986
 
 ## Print do console do navegador
 
-<<  COLOQUE A IMAGEM AQUI >>
+![print desktop](public/img/print-desktop.png)
 
 
 
